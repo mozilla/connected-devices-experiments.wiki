@@ -45,3 +45,14 @@ https://cylonjs.com/
 
 http://devicejs.org/
 http://nodered.org/
+
+
+## Web Services / Platforms / Databases
+AWS IoT
+ThingSpeak
+InfluxDB
+Graphite
+
+[Time series DBs](http://www.erol.si/2015/01/the-complete-list-of-all-timeseries-databases-for-your-iot-project/)
+
+
