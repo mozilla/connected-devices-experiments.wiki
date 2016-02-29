@@ -1,7 +1,10 @@
 # Structure
 1-2 week "sprints"
+
 Sample deliverable for summary.
+
 Narrative review of building a sample project (blog post style) 
+
 Potentially multiple reviewers
 
 # Categories
