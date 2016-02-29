@@ -9,8 +9,11 @@ ESP8266
 
 ## Frameworks
 [Google’s Physical Web](https://google.github.io/physical-web/)
+
 [Google Weave](https://developers.google.com/weave/)
+
 AllJoyn by AllSeen Alliance
+
 [Johnny-Five](http://johnny-five.io/)
 Eclipse IoT Projects including Kura, Mihini, Ponte
 [Eclipse Kura](http://www.eclipse.org/kura/)
