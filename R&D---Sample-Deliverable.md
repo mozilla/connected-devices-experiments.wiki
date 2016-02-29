@@ -2,8 +2,14 @@
 ### Name of Project
 openHAB
 
-### Contributors working on this Project
-258+
+### Summary
+
+### Competitors
+
+### Target Market
+
+### Marketshare / Contributors working on this Project
+258+ developers
 
 ### Project Description
 Universal integration platform for all things around home automation
@@ -62,5 +68,11 @@ White labeled by the QIVICON alliance, a 30+ strong group of companies with at l
 
 ### Current Usage	
 It's currently shipping in many QIVICON based products
+
+## SWOT
+### Strengths
+### Weaknesses
+### Opportunities
+### Threats
 
 ## Further Notes/ links	
