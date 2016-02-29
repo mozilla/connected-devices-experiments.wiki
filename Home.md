@@ -5,6 +5,7 @@ Raspberry Pi
 Intel Edison
 Arduino
 ESP8266
+
 [Larger overview of SBC / hardware platforms](https://docs.google.com/presentation/d/1NmtBTmAI_Cb4ITyOpElGVtCsfD0RDN_j6bUGSz5HR6o/edit#slide=id.ged36010a0_0_124) 
 
 ## Frameworks
@@ -56,3 +57,28 @@ Graphite
 [Time series DBs](http://www.erol.si/2015/01/the-complete-list-of-all-timeseries-databases-for-your-iot-project/)
 
 
+## OSes / Firmwares (large overlap with frameworks)
+Google Brillo
+AllJoyn
+Flavors of embedded Linux
+OpenWRT
+DD-WRT
+
+## Networking / Physical layer / Protocols
+Google Fabric
+Zigbee
+
+## Media-specific software / platforms
+Kodi (formerly XBMC)
+Plex
+Chromecast
+Nexus Player
+
+## AI / NLP / Speech
+Nuance
+Sphinx / Pocket Sphinx
+
+## Open source libraries (catch-all, node libraries, mDNS utils, etc)
+https://github.com/hashicorp/mdns
+confd / etcd
+zookeeper
