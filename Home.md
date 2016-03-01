@@ -79,15 +79,21 @@ Zigbee
 
 ## Media-specific software / platforms
 Kodi (formerly XBMC)
+
 Plex
+
 Chromecast
+
 Nexus Player
 
 ## AI / NLP / Speech
 Nuance
+
 Sphinx / Pocket Sphinx
 
 ## Open source libraries (catch-all, node libraries, mDNS utils, etc)
 https://github.com/hashicorp/mdns
+
 confd / etcd
+
 zookeeper
