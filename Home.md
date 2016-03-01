@@ -1,3 +1,8 @@
+# Prioritization
+A spreadsheet showing our criteria for prioritizing researching frameworks and libraries relative to the entire list of possible research
+
+https://docs.google.com/spreadsheets/d/1GHDeo-jWsCoeLsgIpiynJA0cDNv5T4T22KUMu-4-Yx4/edit
+
 # Structure
 1-2 week "sprints"
 
