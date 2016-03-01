@@ -59,8 +59,11 @@ http://nodered.org/
 
 ## Web Services / Platforms / Databases
 AWS IoT
+
 ThingSpeak
+
 InfluxDB
+
 Graphite
 
 [Time series DBs](http://www.erol.si/2015/01/the-complete-list-of-all-timeseries-databases-for-your-iot-project/)
@@ -68,13 +71,18 @@ Graphite
 
 ## OSes / Firmwares (large overlap with frameworks)
 Google Brillo
+
 AllJoyn
+
 Flavors of embedded Linux
+
 OpenWRT
+
 DD-WRT
 
 ## Networking / Physical layer / Protocols
 Google Fabric
+
 Zigbee
 
 ## Media-specific software / platforms
