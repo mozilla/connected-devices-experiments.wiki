@@ -36,7 +36,7 @@ Eclipse IoT Projects including Kura, Mihini, Ponte
 
 [ThingSpeak](https://thingspeak.com/)
 
-Samsung Smart Things
+[Samsung Smart Things](http://developer.smartthings.com/)
 
 [Bug Labs](http://buglabs.net/)
 
